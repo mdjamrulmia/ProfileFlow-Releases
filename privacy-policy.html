@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ProfileFlow (Chrome Profile Customizer & Switcher)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+      line-height: 1.7;
+      color: #1e293b;
+      background: #f8fafc;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    h1 { font-size: 26px; margin-bottom: 6px; color: #0f172a; }
+    h2 { font-size: 18px; margin-top: 24px; margin-bottom: 8px; color: #0f172a; }
+    p, li { font-size: 15px; color: #334155; }
+    .meta { color: #64748b; font-size: 13px; margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 99px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">100% Local-First • Zero Data Collection</span>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Product: ProfileFlow — Chrome Profile Customizer &amp; Serial Switcher • Last Updated: November 2026</div>
+
+    <h2>1. Overview</h2>
+    <p>
+      ProfileFlow ("Chrome Profile Customizer &amp; Serial Switcher") is a 100% local-first productivity tool designed to help users organize, search, reorder, and switch between their own Google Chrome profiles. We respect your privacy and do <strong>not</strong> collect, transmit, sell, or store any personal data on external servers.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>All preferences and customizations are stored strictly on your own computer via Chrome's local storage (<code>chrome.storage.local</code>) and your optional local companion app config file:</p>
+    <ul>
+      <li>Custom profile serial numbers (1, 2, 3...) and drag-and-drop order</li>
+      <li>Custom profile display names, pinned status, and optional custom avatar images</li>
+      <li>Selected UI theme and window dimensions</li>
+    </ul>
+
+    <h2>3. Localhost Companion Communication</h2>
+    <p>
+      If you install the optional macOS Menu Bar App or Windows Companion Helper, the extension communicates exclusively over your computer's local loopback interface (<code>http://127.0.0.1:48291</code>) or Chrome Native Messaging. No profile information, email address, history, or bookmark data ever leaves your device or touches the internet.
+    </p>
+
+    <h2>4. Permissions Explained</h2>
+    <ul>
+      <li><strong>storage:</strong> Saves your serial numbers, drag order, theme, and window size locally.</li>
+      <li><strong>tabs:</strong> Opens Chrome Settings, Password Manager, or Google Account pages only when you explicitly click those quick-access links.</li>
+      <li><strong>sidePanel:</strong> Enables optional Chrome Side Panel support.</li>
+      <li><strong>nativeMessaging / 127.0.0.1:</strong> Enables optional local communication with the companion desktop helper to read local Chrome profiles and focus/switch profile windows.</li>
+    </ul>
+
+    <h2>5. Third-Party Services &amp; Analytics</h2>
+    <p>
+      This extension contains <strong>no analytics trackers, no advertisements, no remote code execution, and no third-party data sharing</strong>.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact the developer at: <strong>support@infinicoredataworks.com</strong> (replace with your support email before publishing).
+    </p>
+  </div>
+</body>
+</html>
