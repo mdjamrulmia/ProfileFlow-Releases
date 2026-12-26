@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProfileFlow — Chrome Profile Switcher &amp; 1-2-3 Organizer</title>
+  <style>
+    :root { --bg:#0d1117; --card:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e; --blue:#3b82f6; --green:#22c55e; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:920px; margin:0 auto; padding:40px 20px 64px; }
+    header { text-align:center; margin-bottom:40px; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(59,130,246,.15); color:#60a5fa; font-size:12px; font-weight:600; margin-bottom:12px; }
+    h1 { font-size:34px; font-weight:800; margin-bottom:12px; }
+    .sub { color:var(--muted); max-width:660px; margin:0 auto 22px; font-size:16px; }
+    .cta-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:11px 20px; border-radius:10px; font-weight:600; text-decoration:none; font-size:14px; }
+    .btn-primary { background:var(--blue); color:#fff; }
+    .btn-secondary { background:var(--card); color:var(--text); border:1px solid var(--border); }
+    h2 { font-size:22px; margin:36px 0 14px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card.featured { border-color:var(--blue); box-shadow:0 0 0 1px rgba(59,130,246,.35); }
+    .price { font-size:30px; font-weight:800; margin:8px 0; }
+    .price span { font-size:14px; font-weight:500; color:var(--muted); }
+    ul { padding-left:18px; color:var(--muted); font-size:14px; }
+    li { margin:6px 0; }
+    .muted { color:var(--muted); font-size:14px; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    a { color:#60a5fa; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Chrome Extension + macOS &amp; Windows Companion</div>
+      <h1>ProfileFlow — Chrome Profile Switcher</h1>
+      <p class="sub">Search, drag &amp; drop, number (1, 2, 3), and 1-click switch between 50–100+ Google Chrome profiles. Built for agencies, power users, and teams.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/kdgdilhkdgcpbeinpeoljofndlmmhlni" target="_blank" rel="noopener">Add to Chrome (7-Day Free Trial)</a>
+        <a class="btn btn-secondary" href="https://github.com/mdjamrulmia/ProfileFlow-Releases/releases/latest/download/Chrome-Profile-Switcher-Windows-v1.6.3.zip">Download Windows Helper</a>
+        <a class="btn btn-secondary" href="https://github.com/mdjamrulmia/ProfileFlow-Releases/releases/latest/download/Chrome-Profile-Switcher-macOS-MenuBar-v1.6.2.zip">Download macOS Menu Bar App</a>
+      </div>
+    </header>
+
+    <h2>Key Features</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Instant Search &amp; 1-2-3 Serials</strong>
+        <p class="muted" style="margin-top:6px;">Find any Chrome profile by email, custom name, or serial number (#1, #2...) in milliseconds. Drag &amp; drop to reorder.</p>
+      </div>
+      <div class="card">
+        <strong>1-Click Window Switching</strong>
+        <p class="muted" style="margin-top:6px;">Optional local companion app for Windows &amp; macOS syncs all Chrome profiles and opens any profile window in 1 click.</p>
+      </div>
+      <div class="card">
+        <strong>100% Private &amp; Offline Data</strong>
+        <p class="muted" style="margin-top:6px;">Your Chrome profile list, history, and backups never leave your computer. Only license &amp; trial checks hit our API.</p>
+      </div>
+    </div>
+
+    <h2 id="pricing">Simple, Transparent Pricing</h2>
+    <p class="muted" style="margin-bottom:14px;">Every install starts with a <strong>7-day unlimited free trial</strong>. After 7 days, up to <strong>5 Chrome profiles remain free forever</strong>. Upgrade anytime with a License Key delivered instantly after checkout.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="badge" style="margin-bottom:6px;">Monthly</div>
+        <div class="price">$2.99 <span>/ month</span></div>
+        <ul>
+          <li>Unlimited Chrome profiles</li>
+          <li>1-click switching &amp; auto-sync</li>
+          <li>Cancel anytime</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="badge" style="margin-bottom:6px;">Yearly — Save 66%</div>
+        <div class="price">$12 <span>/ year</span></div>
+        <ul>
+          <li>Unlimited Chrome profiles</li>
+          <li>1-click switching &amp; auto-sync</li>
+          <li>Full local backup &amp; restore</li>
+        </ul>
+      </div>
+      <div class="card featured">
+        <div class="badge" style="margin-bottom:6px;">Lifetime — Most Popular</div>
+        <div class="price">$19 <span>one-time</span></div>
+        <ul>
+          <li>Pay once, use forever</li>
+          <li>Unlimited Chrome profiles</li>
+          <li>All future updates included</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Delivery, Refunds &amp; Support</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Digital Delivery:</strong> Immediately after payment, you receive a License Key by email and on the checkout confirmation page. Paste it into the ProfileFlow extension to unlock Pro instantly.</li>
+        <li><strong>Refund Policy:</strong> 14-day money-back guarantee. If ProfileFlow Pro does not work for your workflow, email us within 14 days for a full refund.</li>
+        <li><strong>Support Contact:</strong> <a href="mailto:freelancerjamrulmia@gmail.com">freelancerjamrulmia@gmail.com</a></li>
+      </ul>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 InfiniCore DataWorks (Md Jamrul Mia). All rights reserved.</div>
+      <div>
+        <a href="privacy-policy.html">Privacy Policy</a> &bull;
+        <a href="https://github.com/mdjamrulmia/ProfileFlow-Releases/releases">Companion Releases</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
